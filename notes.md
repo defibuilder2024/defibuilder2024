@@ -18,3 +18,4 @@
 - 2026-11-26 · api returned 429, added backoff
 - 2026-11-27 · api returned 429, added backoff
 - 2026-11-28 · bump deps
+- 2026-11-29 · small fixes
