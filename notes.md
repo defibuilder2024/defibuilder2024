@@ -20,3 +20,4 @@
 - 2026-11-28 · bump deps
 - 2026-11-29 · small fixes
 - 2026-11-30 · sketch the next tool
+- 2026-12-01 · tidy the wallet list
