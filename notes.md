@@ -22,3 +22,4 @@
 - 2026-11-30 · sketch the next tool
 - 2026-12-01 · tidy the wallet list
 - 2026-12-02 · ponytail the funding flow
+- 2026-12-03 · tidy the wallet list
